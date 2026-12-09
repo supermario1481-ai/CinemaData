@@ -58,16 +58,16 @@
       "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22389/114?settore=C"
     },
     {
-      "textStatoProgrammazione": "In Programmazione Dal: 19/11/2026 al 24/11/2026",
-      "textNomeCinema": "",
-      "textTitoloFilm": "",
-      "textOre": "18:30-20:30-22:30",
+      "textStatoProgrammazione": "In Programmazione Dal: 15/12/2026",
+      "textNomeCinema": "MAZARACINEMA",
+      "textTitoloFilm": "DUNE - PARTE TRE",
+      "textOre": "",
       "allineamento": "D",
-      "dataNotifica": "19/11/2026",
-      "urlTrailer": "https://www.youtube.com/watch?v=KKWO4jLB24U",
-      "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/rdc.jpg?raw=true",
+      "dataNotifica": "15/12/2026",
+      "urlTrailer": "https://www.youtube.com/watch?v=BlAyKxScwyk",
+      "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/dune.jpg?raw=true",
       "prezzoTariffa": "Ridotto:7.00€ - Intero:8.00€\nRidotto3D:8.00€ -Intero3D:9.00€",
-      "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22850/114?settore=C"
+      "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22440/113?settore=C"
     }
   ]
 }
