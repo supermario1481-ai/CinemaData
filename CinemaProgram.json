@@ -14,48 +14,48 @@
       "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22699/113?settore=C"
     },
     {
-      "textStatoProgrammazione": "In Programmazione Dal: 26/11/2026 al 01/12/2026",
+      "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
       "textNomeCinema": "MULTISALA GRILLO",
       "textTitoloFilm": "LA NOTTE DELLE FRAGOLE",
       "textOre": "16:30F-18:30-20:30-22:30",
       "allineamento": "U",
-      "dataNotifica": "26/11/2026",
+      "dataNotifica": "10/12/2026",
       "urlTrailer": "https://www.youtube.com/watch?v=BaevOlsiAjI",
       "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/fragole.jpg?raw=true",
       "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22883/113?settore=C"
     },
     {
-      "textStatoProgrammazione": "In Programmazione Dal: 26/11/2026 al 01/12/2026",
+      "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
       "textNomeCinema": "CINEMA EDEN",
       "textTitoloFilm": "HEXE: IL REGNO DELLE STREGHE",
-      "textOre": "16:30F-18:30-20:30",
+      "textOre": "16:30F-18:30",
       "allineamento": "U",
-      "dataNotifica": "26/11/2026",
+      "dataNotifica": "10/12/2026",
       "urlTrailer": "https://www.youtube.com/watch?v=_FGDMkwxuHY",
       "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/hexe.jpg?raw=true",
       "urlPrenotazione": ""
     },
     {
-      "textStatoProgrammazione": "In Programmazione Dal: 26/11/2026 al 01/12/2026",
+      "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
       "textNomeCinema": "MULTISALA GRILLO",
-      "textTitoloFilm": "HUNGER GAMES: L'ALBA SULLA MIETITURA",
-      "textOre": "22:30",
+      "textTitoloFilm": "EXIT 8",
+      "textOre": "20:30-22:30",
       "allineamento": "C",
-      "dataNotifica": "26/11/2026",
-      "urlTrailer": "https://www.youtube.com/watch?v=JHh7_klJXgk",
-      "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/hunger.jpg?raw=true",
-      "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22941/113?settore=C"
+      "dataNotifica": "10/12/2026",
+      "urlTrailer": "https://www.youtube.com/watch?v=Jy1HIBaKivc",
+      "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/exit.jpg?raw=true",
+      "urlPrenotazione": ""
     },
     {
-      "textStatoProgrammazione": "In Programmazione Dal: 26/11/2026 al 01/12/2026",
+      "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
       "textNomeCinema": "CINEMA EDEN",
-      "textTitoloFilm": "TI PRESENTO I FOTTER",
+      "textTitoloFilm": "SUCCEDERÀ QUESTA NOTTE",
       "textOre": "16:30F-18:30-20:30-22:30",
       "allineamento": "C",
-      "dataNotifica": "26/11/2026",
-      "urlTrailer": "https://www.youtube.com/watch?v=SmlHddTeeIA",
-      "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/fotter.jpg?raw=true",
-      "urlPrenotazione": ""
+      "dataNotifica": "10/12/2026",
+      "urlTrailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
+      "urlImmagine": "https://github.com/supermario1481-ai/Configurazione-App-JSON.json/blob/main/succedera.jpg?raw=true",
+      "urlPrenotazione": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22389/114?settore=C"
     },
     {
       "textStatoProgrammazione": "In Programmazione Dal: 19/11/2026 al 24/11/2026",
