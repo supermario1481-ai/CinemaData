@@ -1,12 +1,12 @@
 {
   "NOTE_ISTRUZIONI": "Chiusura: 'tutti', 'eden', 'grillo' , '0' , sopra: 'U' , Sotto: 'D' , Centro 'C', Accapo '\n' ",
-  "chiusura": "",
+  "chiusura": "",,
   "listaFilm": [
     {
       "textStatoProgrammazione": "In Programmazione Dal: 16/12/2026",
       "textNomeCinema": "MAZARACINEMA",
       "textTitoloFilm": "AVENGERS: DOOMSDAY",
-      "textOre": "",
+      "textOre": "16:30-19:30-22:30",
       "allineamento": "D",
       "dataNotifica": "16/12/2026",
       "urlTrailer": "https://www.youtube.com/watch?v=gUth3APCeyg",
@@ -15,8 +15,8 @@
     },
     {
       "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
-      "textNomeCinema": "MULTISALA GRILLO",
-      "textTitoloFilm": "LA NOTTE DELLE FRAGOLE",
+      "textNomeCinema": "",
+      "textTitoloFilm": "",
       "textOre": "16:30F-18:30-20:30-22:30",
       "allineamento": "U",
       "dataNotifica": "10/12/2026",
@@ -37,8 +37,8 @@
     },
     {
       "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
-      "textNomeCinema": "MULTISALA GRILLO",
-      "textTitoloFilm": "EXIT 8",
+      "textNomeCinema": "",
+      "textTitoloFilm": "",
       "textOre": "20:30-22:30",
       "allineamento": "C",
       "dataNotifica": "10/12/2026",
@@ -48,8 +48,8 @@
     },
     {
       "textStatoProgrammazione": "In Programmazione Dal: 10/12/2026 al 14/12/2026",
-      "textNomeCinema": "CINEMA EDEN",
-      "textTitoloFilm": "SUCCEDERÀ QUESTA NOTTE",
+      "textNomeCinema": "",
+      "textTitoloFilm": "",
       "textOre": "16:30F-18:30-20:30-22:30",
       "allineamento": "C",
       "dataNotifica": "10/12/2026",
